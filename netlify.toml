@@ -1,0 +1,6 @@
+# Static HTML/CSS/JS portfolio: no framework, no dependencies, no build step.
+# The most up-to-date copy of the site lives in bala_sai_portfolio/
+# (docs/ is an older copy kept for GitHub Pages).
+[build]
+  command = ""
+  publish = "bala_sai_portfolio"
